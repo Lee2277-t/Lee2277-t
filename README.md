@@ -2,11 +2,11 @@
 
 先有具体问题，再有代码。做的两类东西：**给 AI agent 用的插件**，和**给会计 / 审计日常用的离线小工具**。
 
-全部本地运行，绝大多数不联网、不上传数据。许可证：所有仓库统一 MIT（第三方内容以各自声明为准）。
+全部本地运行，绝大多数不联网、不上传数据。许可证：自有仓库为 MIT；fork 与二创内容以各自仓库的 LICENSE 为准（`awesome-dsh-plugin` 为 CC0，`kurumi-ysm` 为 CC BY-NC-SA 4.0，`dsh-market` 与 `dsh-subagent-bridge` 保留上游版权）。
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Lee2277-t/awesome-lee2277)
 [![Offline first](https://img.shields.io/badge/offline--first-green)](https://github.com/Lee2277-t/awesome-lee2277)
-[![Repos](https://img.shields.io/badge/repos-30-informational)](https://github.com/Lee2277-t?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-39-informational)](https://github.com/Lee2277-t?tab=repositories)
 
 ## 直接在线试（无需安装、数据不出浏览器）
 
@@ -24,8 +24,8 @@
 
 | 想做什么 | 看这里 |
 | --- | --- |
-| 浏览全部工具（30 个仓库的索引） | [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277) |
-| 大文件按页 / 章节 / 关键词拆分（已发 v1.0.0） | [pdf-page-tools](https://github.com/Lee2277-t/pdf-page-tools/releases/latest) |
+| 浏览全部工具（39 个仓库的索引） | [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277) |
+| 大文件按页 / 章节 / 关键词拆分（已发 v1.3.0） | [pdf-page-tools](https://github.com/Lee2277-t/pdf-page-tools/releases/latest) |
 | 让 agent 按需检索本机技能库 | [skill-hub](https://github.com/Lee2277-t/skill-hub) |
 
 ## 几个常用的
