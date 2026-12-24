@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Lee2277-t/awesome-lee2277)
 [![Offline first](https://img.shields.io/badge/offline--first-green)](https://github.com/Lee2277-t/awesome-lee2277)
-[![Repos](https://img.shields.io/badge/repos-39-informational)](https://github.com/Lee2277-t?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-42-informational)](https://github.com/Lee2277-t?tab=repositories)
 
 ## 直接在线试（无需安装、数据不出浏览器）
 
@@ -24,15 +24,16 @@
 
 | 想做什么 | 看这里 |
 | --- | --- |
-| 浏览全部工具（39 个仓库的索引） | [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277) |
+| 浏览全部工具（42 个公开自有仓库索引） | [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277) |
 | 大文件按页 / 章节 / 关键词拆分（已发 v1.3.0） | [pdf-page-tools](https://github.com/Lee2277-t/pdf-page-tools/releases/latest) |
 | 让 agent 按需检索本机技能库 | [skill-hub](https://github.com/Lee2277-t/skill-hub) |
 
 ## 几个常用的
 
-- **审计实习**：[底稿填充](https://github.com/Lee2277-t/workpaper-filler)、[抽凭](https://github.com/Lee2277-t/vouching-sampler)、[勾稽](https://github.com/Lee2277-t/gouji-reconciler)、[截止测试](https://github.com/Lee2277-t/cutoff-tester)、[函证](https://github.com/Lee2277-t/confirmation-letter) —— 双击 HTML 或解压 ZIP 即用
-- **DSH 插件**：[skill-index](https://github.com/Lee2277-t/dsh-skill-index)、[repo-audit](https://github.com/Lee2277-t/dsh-repo-audit)、[miniapp-audit](https://github.com/Lee2277-t/dsh-miniapp-audit)、[zip-verify](https://github.com/Lee2277-t/dsh-zip-verify)、[AIGC 标识](https://github.com/Lee2277-t/dsh-aigc-label)
-- **文档**：[document-translator](https://github.com/Lee2277-t/document-translator)、[material-indexer](https://github.com/Lee2277-t/material-indexer)
+- **审计与财务**：[底稿填充](https://github.com/Lee2277-t/workpaper-filler)、[快速填写](https://github.com/Lee2277-t/workpaper-quickfill)、[快速审核](https://github.com/Lee2277-t/workpaper-verifier)、[抽凭](https://github.com/Lee2277-t/vouching-sampler)、[勾稽](https://github.com/Lee2277-t/gouji-reconciler)、[截止测试](https://github.com/Lee2277-t/cutoff-tester)、[函证](https://github.com/Lee2277-t/confirmation-letter)、[双边对账](https://github.com/Lee2277-t/audit-reconciliation-desk)、[银行对账单识别](https://github.com/Lee2277-t/bank-statement-extractor)、[银行询证函批量生成](https://github.com/Lee2277-t/bank-confirmation-tool)、[Word 模板批量生成](https://github.com/Lee2277-t/word-batch-generator)、[信贷字段复核](https://github.com/Lee2277-t/credit-doc-field-review)
+- **DSH 插件**：[ocr-light](https://github.com/Lee2277-t/dsh-ocr-light)（⭐2）、[skill-index](https://github.com/Lee2277-t/dsh-skill-index)、[repo-audit](https://github.com/Lee2277-t/dsh-repo-audit)、[miniapp-audit](https://github.com/Lee2277-t/dsh-miniapp-audit)、[zip-verify](https://github.com/Lee2277-t/dsh-zip-verify)、[AIGC 标识](https://github.com/Lee2277-t/dsh-aigc-label)、[font-subset](https://github.com/Lee2277-t/dsh-font-subset)、[tool-gate](https://github.com/Lee2277-t/dsh-tool-gate)、[project-tools](https://github.com/Lee2277-t/dsh-project-tools)、[dsh-resolve](https://github.com/Lee2277-t/dsh-resolve)
+- **技能 / 知识库 / Agent 协作**：[agent-handoff-relay](https://github.com/Lee2277-t/agent-handoff-relay)、[skill-library-health](https://github.com/Lee2277-t/skill-library-health)、[skill-value-eval](https://github.com/Lee2277-t/skill-value-eval)、[kb-doctor](https://github.com/Lee2277-t/kb-doctor)、[dsh-subagent-bridge](https://github.com/Lee2277-t/dsh-subagent-bridge)
+- **文档、媒体与系统**：[document-translator](https://github.com/Lee2277-t/document-translator)、[material-indexer](https://github.com/Lee2277-t/material-indexer)、[jingyin-watermark-remover](https://github.com/Lee2277-t/jingyin-watermark-remover)、[win-cache-relocator](https://github.com/Lee2277-t/win-cache-relocator)、[github-publish-playbook](https://github.com/Lee2277-t/github-publish-playbook)
 
 ## 置顶项目（建议从这 6 个看）
 
