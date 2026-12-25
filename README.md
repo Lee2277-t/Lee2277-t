@@ -24,15 +24,16 @@
 
 | 想做什么 | 看这里 |
 | --- | --- |
-| 浏览全部工具（42 个公开自有仓库索引） | [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277) |
+| 浏览全部工具（42 个公开自有仓库索引） | [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277) · [审计工具包 v1.2](https://github.com/Lee2277-t/awesome-lee2277/releases/tag/v1.2-toolbox) |
+| 一键生成 12 个全宿主 MCP 配置（6 种宿主） | [MCP 配置生成器](https://lee2277-t.github.io/awesome-lee2277/mcp-config.html) |
 | 大文件按页 / 章节 / 关键词拆分（已发 v1.3.0） | [pdf-page-tools](https://github.com/Lee2277-t/pdf-page-tools/releases/latest) |
 | 让 agent 按需检索本机技能库 | [skill-hub](https://github.com/Lee2277-t/skill-hub) |
 
 ## 几个常用的
 
 - **审计与财务**：[底稿填充 v0.9.2](https://github.com/Lee2277-t/workpaper-filler/releases/latest)、[快速填写 v0.2.1](https://github.com/Lee2277-t/workpaper-quickfill/releases/latest)、[快速审核 v1.2.0](https://github.com/Lee2277-t/workpaper-verifier/releases/latest)、[抽凭](https://github.com/Lee2277-t/vouching-sampler)、[勾稽](https://github.com/Lee2277-t/gouji-reconciler)、[截止测试](https://github.com/Lee2277-t/cutoff-tester)、[函证](https://github.com/Lee2277-t/confirmation-letter)、[双边对账](https://github.com/Lee2277-t/audit-reconciliation-desk)、[银行对账单识别](https://github.com/Lee2277-t/bank-statement-extractor)、[银行询证函批量生成](https://github.com/Lee2277-t/bank-confirmation-tool)、[Word 模板批量生成](https://github.com/Lee2277-t/word-batch-generator)、[信贷字段复核](https://github.com/Lee2277-t/credit-doc-field-review)
-- **全宿主 MCP 工具 / DSH 插件**：[ocr-light](https://github.com/Lee2277-t/dsh-ocr-light)（⭐2，MCP）、[repo-audit](https://github.com/Lee2277-t/repo-audit)（MCP / CLI）、[miniapp-audit](https://github.com/Lee2277-t/miniapp-audit)（MCP）、[aigc-label](https://github.com/Lee2277-t/aigc-label)（MCP / CLI / Action）、[project-tools](https://github.com/Lee2277-t/project-tools)（MCP）、[tool-gate](https://github.com/Lee2277-t/tool-gate)（MCP / JS）、[skill-index](https://github.com/Lee2277-t/skill-index)（MCP / JS）、[zip-verify](https://github.com/Lee2277-t/zip-verify)（MCP / JS）、[font-subset](https://github.com/Lee2277-t/font-subset)（MCP / JS）、[resolve](https://github.com/Lee2277-t/resolve)（MCP / JS）
-- **技能 / 知识库 / Agent 协作**：[agent-handoff-relay](https://github.com/Lee2277-t/agent-handoff-relay)、[skill-library-health](https://github.com/Lee2277-t/skill-library-health)、[skill-value-eval](https://github.com/Lee2277-t/skill-value-eval)、[kb-doctor v1.2.0](https://github.com/Lee2277-t/kb-doctor/releases/latest)、[dsh-subagent-bridge](https://github.com/Lee2277-t/dsh-subagent-bridge)
+- **全宿主 MCP 工具 / DSH 插件**：[ocr-light](https://github.com/Lee2277-t/dsh-ocr-light)（⭐2，MCP）、[repo-audit](https://github.com/Lee2277-t/repo-audit)（MCP / CLI）、[miniapp-audit](https://github.com/Lee2277-t/miniapp-audit)（MCP）、[aigc-label](https://github.com/Lee2277-t/aigc-label)（MCP / CLI / Action）、[project-tools](https://github.com/Lee2277-t/project-tools)（MCP）、[tool-gate](https://github.com/Lee2277-t/tool-gate)（MCP / JS）、[skill-index](https://github.com/Lee2277-t/skill-index)（MCP / JS）、[zip-verify v1.1.1](https://github.com/Lee2277-t/zip-verify/releases/latest)（MCP / JS）、[font-subset](https://github.com/Lee2277-t/font-subset)（MCP / JS）、[resolve](https://github.com/Lee2277-t/resolve)（MCP / JS）
+- **技能 / 知识库 / Agent 协作**：[agent-handoff-relay](https://github.com/Lee2277-t/agent-handoff-relay)、[skill-library-health v1.1.0](https://github.com/Lee2277-t/skill-library-health/releases/latest)、[skill-value-eval](https://github.com/Lee2277-t/skill-value-eval)、[kb-doctor v1.2.0](https://github.com/Lee2277-t/kb-doctor/releases/latest)、[dsh-subagent-bridge](https://github.com/Lee2277-t/dsh-subagent-bridge)
 - **文档、媒体与系统**：[document-translator](https://github.com/Lee2277-t/document-translator)、[material-indexer](https://github.com/Lee2277-t/material-indexer)、[jingyin-watermark-remover](https://github.com/Lee2277-t/jingyin-watermark-remover)、[win-cache-relocator](https://github.com/Lee2277-t/win-cache-relocator)、[github-publish-playbook](https://github.com/Lee2277-t/github-publish-playbook)
 
 ## 置顶项目（建议从这 6 个看）
